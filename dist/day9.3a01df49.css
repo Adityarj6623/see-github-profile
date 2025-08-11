@@ -1,0 +1,43 @@
+body {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+#heading {
+  background-color: #494995;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+  display: flex;
+}
+
+h1 {
+  color: #fff;
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.profile {
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  margin-left: 30px;
+  margin-right: 30px;
+  display: flex;
+}
+
+img {
+  border-radius: 40%;
+  height: 200px;
+}
+
+.cards {
+  text-align: center;
+  border: 2px solid #000;
+  margin-top: 10px;
+  margin-left: 10px;
+  padding: 20px 10px;
+}
+/*# sourceMappingURL=day9.3a01df49.css.map */
